@@ -1,0 +1,24 @@
+{
+  "name": "brulee-api",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch server/main.ts",
+    "start": "node server/main.ts",
+    "test": "node scripts/startup.ts && node scripts/e2e.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "better-sqlite3": "^13.2.0",
+    "@noble/curves": "^2.0.1",
+    "@noble/hashes": "^2.4.0"
+  },
+  "devDependencies": {
+    "typescript": "~6.0.3",
+    "@types/node": "^24.19.2",
+    "@types/better-sqlite3": "^9.6.0",
+    "@noble/ciphers": "^2.4.0",
+    "hash-wasm": "^4.13.0"
+  }
+}
